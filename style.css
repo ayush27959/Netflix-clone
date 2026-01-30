@@ -1,0 +1,310 @@
+<style>@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+</style>* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: black;
+}
+
+.main {
+  background-image: url(net.jpg);
+  background-size: max(1200px, 100vw);
+
+  background-position: center center;
+  background-repeat: no-repeat;
+  height: 70vh;
+  position: relative;
+
+}
+
+.main .box {
+  height: 70vh;
+  width: 100%;
+  opacity: 0.75;
+  position: absolute;
+  top: 0;
+  background-color: black;
+}
+
+nav {
+  max-width: 60vw;
+  display: flex;
+  margin: auto;
+  justify-content: space-between;
+  align-items: center;
+  height: 62px;
+
+}
+
+nav span img {
+  color: red;
+  fill: red;
+  font-weight: bolder;
+  width: 128px;
+  position: relative;
+  z-index: 10;
+}
+
+nav button {
+  position: relative;
+  z-index: 15;
+}
+
+.hero {
+  height: calc(100% - 62px);
+  display: flex;
+  justify-content: center;
+  color: white;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  text-align: center;
+  gap: 10px;
+  padding: 0 30px;
+
+}
+
+.hero> :first-child {
+  text-align: center;
+  font-style: 'Popins', sens-sefif;
+  font-weight: bolder;
+  font-size: 48px;
+  gap: 23px;
+  font-weight: bolder;
+}
+
+.hero> :nth-child(2) {
+  text-align: center;
+  font-weight: 400;
+  font-size: 24px;
+
+}
+
+
+.hero> :nth-child(3) {
+  text-align: center;
+  font-weight: 400;
+  font-size: 18px;
+
+}
+
+.line {
+  background-color: rgb(19, 18, 18);
+  height: 9px;
+  position: relative;
+  z-index: 20;
+
+}
+
+.btn {
+
+  padding: 3px 8px;
+  font-weight: bold;
+  background-color: white;
+}
+
+.btn-red {
+  background-color: red;
+  color: white;
+  font-size: 20px;
+  padding: 3px 24px;
+  border-radius: calc(100px - 0.0625rem);
+  border-style: solid;
+  border-width: 0.0625rem;
+  transition: inherit;
+}
+
+.btn-red-sm {
+  background-color: red;
+  color: white;
+  font-weight: 400;
+}
+
+.main input {
+  font-size: 12pxpx;
+  color: white;
+  padding: 9px 35px;
+  background-color: rgba(23, 23, 23, 0.7);
+  border: 1px solid rgba(206, 202, 202, 0.5);
+}
+
+.hero-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+
+}
+
+.first {
+  display: flex;
+  justify-content: center;
+  max-width: 70vw;
+  color: white;
+  margin: auto;
+   justify-content: center;
+   align-items: center; 
+
+}
+@media screen and (max-width: 1300px) {
+
+  .first{
+    flex-wrap: wrap;
+  }
+
+  
+}
+
+.image-section {
+  position: relative;
+}
+
+.image-section img {
+  width: 30vw;
+  position: relative;
+  z-index: 10;
+
+}
+
+.image-section video {
+  position: absolute;
+  top: 51px;
+  width: 28vw;
+  justify-content: center;
+}
+
+.secImg {
+  position: relative;
+}
+
+.secImg img {
+  width: 555px;
+  position: relative;
+  z-index: 10;
+}
+
+.secImg video {
+  position: absolute;
+  top: 51px;
+  right: 0;
+  width: 555px;
+}
+
+section.first>div {
+  display: flex;
+  flex-direction: column;
+  padding: 34px 0;
+}
+
+section .first > div {
+display: flex;
+flex-direction: column;
+
+}
+
+.first>div :nth-child(1) {
+  font-size: 48px;
+  font-weight: bolder;
+}
+
+.first>div :nth-child(2) {
+  font-size: 20px;
+
+}
+h2{
+  color: white;
+  font-size: 48px;
+
+}
+.questionbox i{
+  filter: invert(1);
+}
+.questionbox:hover {
+  background-color: #414141;
+  color: white;
+}
+.questions{
+  background-color: black;
+text-align: center;
+padding: 34px;
+margin: auto;
+
+}
+.questionbox{
+  transition: all 1s ease-out;
+display: flex;
+background-color: #2d2d2d;
+justify-content: space-between;
+padding:24px;
+max-width: 60vw;
+margin:20px auto;
+font-size: 24px;
+cursor: pointer;
+  }
+footer{
+  
+  color: white;
+  max-width: 60vw;
+  margin: auto;
+  padding: 30px;
+  
+}
+.footer{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  color: white;
+}
+.footer a{
+  color: white;
+  font-size: 14px;
+  
+}
+footer .call{
+  color: white;
+  padding: 34px 0;
+}
+.footer-item{
+  display: flex;
+  flex-direction: column;
+  gap:23px ;
+}
+@media screen and (max-width: 1300px) {
+
+  nav{
+    max-width: 90vw;
+  }
+.footer{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  color: white;
+  gap: 45px;
+}
+
+.image-section img{
+  width:350px;
+}
+.image-section video{
+  width: 350px;
+}
+.hero> :nth-child(1) {
+font-size: 30px; 
+
+}
+.hero> :nth-child(2) {
+  font-size: 16px;
+} 
+.hero> :nth-child(3) {
+  font-size: 16px;
+} 
+.hero-button{
+  flex-direction: column;
+}
+.questionbox{
+  font-size: 15px;
+}
+footer{
+  max-width: 90vw;
+}
